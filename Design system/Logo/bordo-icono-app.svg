@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE9B0"/><stop offset=".35" stop-color="#E2BC6A"/><stop offset=".55" stop-color="#B8893A"/><stop offset=".8" stop-color="#E6C477"/><stop offset="1" stop-color="#8F6628"/></linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1C7"/><stop offset=".45" stop-color="#D9AE5C"/><stop offset="1" stop-color="#8A6224"/></linearGradient>
+<linearGradient id="pearl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E9E3D6"/><stop offset="1" stop-color="#B9B2A2"/></linearGradient>
+<linearGradient id="pearl2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EEE0"/><stop offset="1" stop-color="#9C9484"/></linearGradient>
+<radialGradient id="disc" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#1F4C7E"/><stop offset=".6" stop-color="#0E2A47"/><stop offset="1" stop-color="#060F1B"/></radialGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B6AA6"/><stop offset="1" stop-color="#0B2340"/></linearGradient>
+<filter id="bevel" x="-10%" y="-10%" width="120%" height="120%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.7" result="b"/>
+<feSpecularLighting in="b" surfaceScale="5" specularConstant="1.1" specularExponent="26" lighting-color="#FFF4D2" result="spec"><fePointLight x="-60" y="-80" z="160"/></feSpecularLighting>
+<feComposite in="spec" in2="SourceAlpha" operator="in" result="spec2"/>
+<feDiffuseLighting in="b" surfaceScale="4" diffuseConstant="1" lighting-color="#ffffff" result="diff"><feDistantLight azimuth="235" elevation="55"/></feDiffuseLighting>
+<feComposite in="diff" in2="SourceAlpha" operator="in" result="diff2"/>
+<feBlend in="SourceGraphic" in2="diff2" mode="multiply" result="m"/>
+<feComposite in="m" in2="spec2" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="lit"/>
+<feDropShadow in="lit" dx="3" dy="5" stdDeviation="3.2" flood-color="#000" flood-opacity=".55"/>
+</filter>
+<filter id="soft"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".6"/></filter>
+</defs><rect width="240" height="240" fill="#0B1621"/><g transform="translate(20,20)"><g transform="translate(14,10)">
+<circle cx="90" cy="90" r="84" fill="url(#disc)" filter="url(#soft)"/>
+<clipPath id="cl"><circle cx="90" cy="90" r="76"/></clipPath>
+<g clip-path="url(#cl)">
+<rect x="0" y="112" width="180" height="70" fill="url(#sea)"/>
+<path d="M0 112 Q22 104 45 112 T90 112 T135 112 T180 112 V120 H0Z" fill="#3C7CB8" opacity=".55"/>
+<path d="M0 126 Q22 119 45 126 T90 126 T135 126 T180 126" fill="none" stroke="#9CC3E6" stroke-width="2" opacity=".45"/>
+<path d="M0 142 Q22 136 45 142 T90 142 T135 142 T180 142" fill="none" stroke="#9CC3E6" stroke-width="1.6" opacity=".3"/>
+</g>
+<g filter="url(#bevel)">
+<circle cx="90" cy="90" r="80" fill="none" stroke="url(#goldH)" stroke-width="9"/>
+<path d="M88 30 V104 H42 Z" fill="url(#pearl)"/>
+<path d="M97 46 V104 H138 Z" fill="url(#pearl2)"/>
+<path d="M92 24 V108" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M38 108 H146 L134 124 Q90 132 52 124 Z" fill="url(#gold)"/>
+</g>
+</g></g></svg>
